@@ -2,7 +2,8 @@
 
 A small web app that generates Bauhaus-style abstract geometric art in the browser.
 Plain HTML, CSS and JavaScript: no build step, no server, no API, no AI.
-see it in action [here](https://sepehrime.github.io/abstraite/)
+
+Live demo: https://sepehrime.github.io/abstraite/
 
 ## Run it
 
@@ -15,6 +16,7 @@ Double-click `index.html` (or drag it into any modern browser). That's it.
 - **Vibe**: Calm, Balanced, Bold, Playful, Minimal. Changes how busy the piece is and which colours lead.
 - **Detail**, **Format** (square / portrait / landscape), **Frame**, grid lines and paper grain.
 - **Generate** (or press Space) for a new piece. **Save PNG** (or press S) downloads it at 1×, 2× or 4×.
+- **Recent** keeps your last few pieces in this session; click one to bring it back.
 - Every piece has a **seed**. Same seed + same settings = same artwork, so **Copy link** shares the exact piece.
   Changing colour or vibe keeps the seed, so you can recolour a piece you like.
 - **Add to gallery** saves a piece to the **Gallery** page. Only its seed and settings are stored (in your browser's
